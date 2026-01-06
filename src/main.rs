@@ -12,6 +12,8 @@ fn main() {
     let x: f64 = x.trim().parse().expect("Please type a number!");
 
     let c_temp: f64 = far_to_cel(x);
+
+    println!("The temperature in Celcius is: {c_temp}");
 }
 fn far_to_cel(x: f64) -> f64 {
     (x - 32.0) / 1.8
